@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "拾词 · WordBridge",
+  "short_name": "拾词",
+  "description": "翻译、收藏并复习词句",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#FCF8FA",
+  "background_color": "#FCF8FA",
+  "icons": [
+    { "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
